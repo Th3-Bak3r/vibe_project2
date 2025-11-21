@@ -1,0 +1,84 @@
+:root {
+  --background: #f0f0f0;
+  --foreground: #222;
+  --card-background: #fff;
+  --card-shadow: rgba(0, 0, 0, 0.1);
+  --primary: #4f46e5;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+#theme-toggle {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 2rem;
+}
+
+.card {
+  background-color: var(--card-background);
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px var(--card-shadow);
+  overflow: hidden;
+  text-align: center;
+  padding: 1rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+}
+
+.card h2 {
+  margin: 1rem 0 0.5rem;
+}
+
+.card p {
+  margin: 0;
+  color: #555;
+}
+
+body.dark {
+  --background: #121212;
+  --foreground: #eee;
+  --card-background: #1e1e1e;
+  --card-shadow: rgba(0, 0, 0, 0.5);
+}
